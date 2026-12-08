@@ -8,10 +8,10 @@ Historical inventory as of **December 8, 2026**. Solved challenges and published
 
 | Platform | Recorded solves | Published write-ups |
 |---|---:|---:|
-| [PortSwigger](platforms/PortSwigger/README.md) | 12 | 0 |
+| [PortSwigger](platforms/PortSwigger/README.md) | 12 | 12 |
 | [CyberEDU](platforms/CyberEDU/README.md) | 12 | 0 |
-| [CyLab Security Academy](platforms/CyLab/README.md) | 25 | 0 |
-| **Total** | **49** | **0** |
+| [CyLab Security Academy](platforms/CyLab/README.md) | 25 | 12 |
+| **Total** | **49** | **24** |
 
 ## Areas of practice
 
@@ -27,7 +27,7 @@ Web application security, authentication, SQL and NoSQL injection, cross-site sc
 
 ## Documentation approach
 
-Historical solves are catalogued without invented solutions. New write-ups are based on my own challenge notes, with AI-assisted technical editing, formatting and repository maintenance. Unknown dates and CyLab difficulty labels are left unspecified. The imported inventory reflects account dashboard data and is not independently reproduced.
+Historical solves are catalogued without invented personal experience. Published historical write-ups reconstruct documented methods using credited sources; each contains a documentation note at the end. CyberEDU solutions are withheld under its publication rules. New write-ups are based on my own challenge notes, with AI-assisted technical editing, formatting and repository maintenance. Unknown dates and CyLab difficulty labels are left unspecified. The imported inventory reflects account dashboard data and is not independently reproduced.
 
 ## Responsible disclosure and scope
 
