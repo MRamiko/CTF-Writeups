@@ -4,7 +4,7 @@ A personal cybersecurity learning portfolio by [MRamiko](https://github.com/MRam
 
 ## Progress
 
-Historical inventory as of **December 8, 2026**. Solved challenges and published write-ups are tracked separately. CyLab counts reflect the user's screenshot-confirmed solves; eight additional unconfirmed imports are excluded from the totals.
+Progress as of **December 8, 2026**. Solved challenges and published write-ups are tracked separately.
 
 | Platform | Recorded solves | Published write-ups |
 |---|---:|---:|
@@ -27,7 +27,7 @@ Web application security, authentication, SQL and NoSQL injection, cross-site sc
 
 ## Documentation approach
 
-Historical solves are catalogued without invented personal experience. Published historical write-ups reconstruct documented methods using credited sources; each contains a documentation note at the end. CyberEDU solutions are withheld under its publication rules. New write-ups are based on my own challenge notes, with AI-assisted technical editing, formatting and repository maintenance. Unknown dates and CyLab difficulty labels are left unspecified. The inventory reflects account dashboard data and user-provided CyLab screenshots; original solves were not independently reproduced.
+Write-ups focus on challenge methodology, technical findings, lessons learned and defensive considerations. Earlier solutions are reconstructed from credited references where original notes are unavailable. New write-ups are based on contemporaneous challenge notes. CyberEDU solutions are withheld in accordance with platform rules. Unknown completion dates and CyLab difficulty ratings are left unspecified.
 
 ## Responsible disclosure and scope
 
