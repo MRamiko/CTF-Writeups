@@ -4,18 +4,18 @@ A personal cybersecurity learning portfolio by [MRamiko](https://github.com/MRam
 
 ## Progress
 
-Historical inventory as of **December 8, 2026**. Solved challenges and published write-ups are tracked separately.
+Historical inventory as of **December 8, 2026**. Solved challenges and published write-ups are tracked separately. CyLab counts reflect the user's screenshot-confirmed solves; eight additional unconfirmed imports are excluded from the totals.
 
 | Platform | Recorded solves | Published write-ups |
 |---|---:|---:|
 | [PortSwigger](platforms/PortSwigger/README.md) | 12 | 12 |
 | [CyberEDU](platforms/CyberEDU/README.md) | 12 | 0 |
-| [CyLab Security Academy](platforms/CyLab/README.md) | 25 | 12 |
-| **Total** | **49** | **24** |
+| [CyLab Security Academy](platforms/CyLab/README.md) | 18 | 1 |
+| **Total** | **42** | **13** |
 
 ## Areas of practice
 
-Web application security, authentication, SQL and NoSQL injection, cross-site scripting, path traversal, reverse engineering, binary exploitation, steganography, general CTF skills and AI fundamentals.
+Web application security, authentication, SQL and NoSQL injection, cross-site scripting, path traversal, reverse engineering, binary exploitation and steganography.
 
 ## Repository guide
 
@@ -27,7 +27,7 @@ Web application security, authentication, SQL and NoSQL injection, cross-site sc
 
 ## Documentation approach
 
-Historical solves are catalogued without invented personal experience. Published historical write-ups reconstruct documented methods using credited sources; each contains a documentation note at the end. CyberEDU solutions are withheld under its publication rules. New write-ups are based on my own challenge notes, with AI-assisted technical editing, formatting and repository maintenance. Unknown dates and CyLab difficulty labels are left unspecified. The imported inventory reflects account dashboard data and is not independently reproduced.
+Historical solves are catalogued without invented personal experience. Published historical write-ups reconstruct documented methods using credited sources; each contains a documentation note at the end. CyberEDU solutions are withheld under its publication rules. New write-ups are based on my own challenge notes, with AI-assisted technical editing, formatting and repository maintenance. Unknown dates and CyLab difficulty labels are left unspecified. The inventory reflects account dashboard data and user-provided CyLab screenshots; original solves were not independently reproduced.
 
 ## Responsible disclosure and scope
 
