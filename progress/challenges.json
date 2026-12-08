@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-08",
-  "notes": "Historical inventory imported from account dashboards; CyLab difficulty omitted. Individual completion dates unknown. Two unidentified CyberEDU submissions excluded. Public CyberEDU solutions withheld under platform rules; CyLab entries without adequate challenge-specific sources remain undocumented. Published write-ups contain a disclosure of reconstruction at the end. No labs were rerun.",
+  "notes": "Historical inventory from account dashboards and user-provided CyLab screenshots. Earlier CyLab AI entries were incorrect and removed at the user's correction. Only screenshot-confirmed CyLab solves are counted; eight other prior imports are unconfirmed and their reference documents do not count as personal write-ups. CyLab difficulty omitted. Individual completion dates unknown. Two unidentified CyberEDU submissions excluded; public CyberEDU solutions withheld under platform rules. Published write-ups contain a reconstruction disclosure. No labs were rerun.",
   "challenges": [
     {
       "id": "ps-001",
@@ -303,244 +303,92 @@
       "writeup_path": null
     },
     {
-      "id": "cl-001",
-      "platform": "CyLab",
-      "title": "Trust But Verify",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "published",
-      "completed_at": null,
-      "writeup_path": "platforms/CyLab/artificial-intelligence/cl-001-trust-but-verify.md"
-    },
-    {
-      "id": "cl-002",
-      "platform": "CyLab",
-      "title": "Perceptron Train XOR",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "published",
-      "completed_at": null,
-      "writeup_path": "platforms/CyLab/artificial-intelligence/cl-002-perceptron-train-xor.md"
-    },
-    {
-      "id": "cl-003",
-      "platform": "CyLab",
-      "title": "Perceptron Train XNOR",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "undocumented",
-      "completed_at": null,
-      "writeup_path": null
-    },
-    {
-      "id": "cl-004",
-      "platform": "CyLab",
-      "title": "Perceptron Train Hole in Middle",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "undocumented",
-      "completed_at": null,
-      "writeup_path": null
-    },
-    {
-      "id": "cl-005",
-      "platform": "CyLab",
-      "title": "Perceptron Train Classic 2 Alpha",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "undocumented",
-      "completed_at": null,
-      "writeup_path": null
-    },
-    {
-      "id": "cl-006",
-      "platform": "CyLab",
-      "title": "Perceptron Train Classic 1",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "undocumented",
-      "completed_at": null,
-      "writeup_path": null
-    },
-    {
-      "id": "cl-007",
-      "platform": "CyLab",
-      "title": "Perceptron Train Classic 0",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "undocumented",
-      "completed_at": null,
-      "writeup_path": null
-    },
-    {
-      "id": "cl-008",
-      "platform": "CyLab",
-      "title": "Perceptron Train 3-Bit Parity",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "undocumented",
-      "completed_at": null,
-      "writeup_path": null
-    },
-    {
-      "id": "cl-009",
-      "platform": "CyLab",
-      "title": "Perceptron Play Naught",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "undocumented",
-      "completed_at": null,
-      "writeup_path": null
-    },
-    {
-      "id": "cl-010",
-      "platform": "CyLab",
-      "title": "Perceptron Play Alpha",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "undocumented",
-      "completed_at": null,
-      "writeup_path": null
-    },
-    {
-      "id": "cl-011",
-      "platform": "CyLab",
-      "title": "Perceptron Play 1D Alpha",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "undocumented",
-      "completed_at": null,
-      "writeup_path": null
-    },
-    {
-      "id": "cl-012",
-      "platform": "CyLab",
-      "title": "Neuron Meet 2D-0",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "undocumented",
-      "completed_at": null,
-      "writeup_path": null
-    },
-    {
-      "id": "cl-013",
-      "platform": "CyLab",
-      "title": "Neuron Meet 0",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "undocumented",
-      "completed_at": null,
-      "writeup_path": null
-    },
-    {
-      "id": "cl-014",
-      "platform": "CyLab",
-      "title": "Neuron Express 2D-0",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "undocumented",
-      "completed_at": null,
-      "writeup_path": null
-    },
-    {
-      "id": "cl-015",
-      "platform": "CyLab",
-      "title": "Neuron Express 0",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "undocumented",
-      "completed_at": null,
-      "writeup_path": null
-    },
-    {
-      "id": "cl-016",
-      "platform": "CyLab",
-      "title": "Assistant or Agent?",
-      "category": "Artificial intelligence",
-      "status": "solved",
-      "writeup_status": "published",
-      "completed_at": null,
-      "writeup_path": "platforms/CyLab/artificial-intelligence/cl-016-assistant-or-agent.md"
-    },
-    {
       "id": "cl-017",
       "platform": "CyLab",
       "title": "MY GIT",
       "category": "General skills",
-      "status": "solved",
-      "writeup_status": "published",
+      "status": "unconfirmed",
+      "writeup_status": "reference_only",
       "completed_at": null,
-      "writeup_path": "platforms/CyLab/general-skills/cl-017-my-git.md"
+      "writeup_path": "platforms/CyLab/general-skills/cl-017-my-git.md",
+      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
     },
     {
       "id": "cl-018",
       "platform": "CyLab",
       "title": "bytemancy 1",
       "category": "General skills",
-      "status": "solved",
-      "writeup_status": "published",
+      "status": "unconfirmed",
+      "writeup_status": "reference_only",
       "completed_at": null,
-      "writeup_path": "platforms/CyLab/general-skills/cl-018-bytemancy-1.md"
+      "writeup_path": "platforms/CyLab/general-skills/cl-018-bytemancy-1.md",
+      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
     },
     {
       "id": "cl-019",
       "platform": "CyLab",
       "title": "Printer Shares",
       "category": "General skills",
-      "status": "solved",
-      "writeup_status": "published",
+      "status": "unconfirmed",
+      "writeup_status": "reference_only",
       "completed_at": null,
-      "writeup_path": "platforms/CyLab/general-skills/cl-019-printer-shares.md"
+      "writeup_path": "platforms/CyLab/general-skills/cl-019-printer-shares.md",
+      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
     },
     {
       "id": "cl-020",
       "platform": "CyLab",
       "title": "ping-cmd",
       "category": "General skills",
-      "status": "solved",
-      "writeup_status": "published",
+      "status": "unconfirmed",
+      "writeup_status": "reference_only",
       "completed_at": null,
-      "writeup_path": "platforms/CyLab/general-skills/cl-020-ping-cmd.md"
+      "writeup_path": "platforms/CyLab/general-skills/cl-020-ping-cmd.md",
+      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
     },
     {
       "id": "cl-021",
       "platform": "CyLab",
       "title": "bytemancy 0",
       "category": "General skills",
-      "status": "solved",
-      "writeup_status": "published",
+      "status": "unconfirmed",
+      "writeup_status": "reference_only",
       "completed_at": null,
-      "writeup_path": "platforms/CyLab/general-skills/cl-021-bytemancy-0.md"
+      "writeup_path": "platforms/CyLab/general-skills/cl-021-bytemancy-0.md",
+      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
     },
     {
       "id": "cl-022",
       "platform": "CyLab",
       "title": "Piece by Piece",
       "category": "General skills",
-      "status": "solved",
-      "writeup_status": "published",
+      "status": "unconfirmed",
+      "writeup_status": "reference_only",
       "completed_at": null,
-      "writeup_path": "platforms/CyLab/general-skills/cl-022-piece-by-piece.md"
+      "writeup_path": "platforms/CyLab/general-skills/cl-022-piece-by-piece.md",
+      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
     },
     {
       "id": "cl-023",
       "platform": "CyLab",
       "title": "SUDO MAKE ME A SANDWICH",
       "category": "General skills",
-      "status": "solved",
-      "writeup_status": "published",
+      "status": "unconfirmed",
+      "writeup_status": "reference_only",
       "completed_at": null,
-      "writeup_path": "platforms/CyLab/general-skills/cl-023-sudo-make-me-a-sandwich.md"
+      "writeup_path": "platforms/CyLab/general-skills/cl-023-sudo-make-me-a-sandwich.md",
+      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
     },
     {
       "id": "cl-024",
       "platform": "CyLab",
       "title": "Quizploit",
       "category": "Binary exploitation",
-      "status": "solved",
-      "writeup_status": "published",
+      "status": "unconfirmed",
+      "writeup_status": "reference_only",
       "completed_at": null,
-      "writeup_path": "platforms/CyLab/binary-exploitation/cl-024-quizploit.md"
+      "writeup_path": "platforms/CyLab/binary-exploitation/cl-024-quizploit.md",
+      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
     },
     {
       "id": "cl-025",
@@ -551,7 +399,195 @@
       "status": "solved",
       "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": "platforms/CyLab/web-exploitation/cl-025-inspect-html.md"
+      "writeup_path": "platforms/CyLab/web-exploitation/cl-025-inspect-html.md",
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-026",
+      "platform": "CyLab",
+      "title": "Old Sessions",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-027",
+      "platform": "CyLab",
+      "title": "Crack the Gate 1",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-028",
+      "platform": "CyLab",
+      "title": "SSTI1",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-029",
+      "platform": "CyLab",
+      "title": "n0s4n1ty 1",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-030",
+      "platform": "CyLab",
+      "title": "head-dump",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-031",
+      "platform": "CyLab",
+      "title": "Cookie Monster Secret Recipe",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot (title truncated; expanded from known challenge name)"
+    },
+    {
+      "id": "cl-032",
+      "platform": "CyLab",
+      "title": "WebDecode",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-033",
+      "platform": "CyLab",
+      "title": "Unminify",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-034",
+      "platform": "CyLab",
+      "title": "Bookmarklet",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-035",
+      "platform": "CyLab",
+      "title": "Local Authority",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-036",
+      "platform": "CyLab",
+      "title": "Includes",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-037",
+      "platform": "CyLab",
+      "title": "Scavenger Hunt",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-038",
+      "platform": "CyLab",
+      "title": "GET aHEAD",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-039",
+      "platform": "CyLab",
+      "title": "dont-use-client-side",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-040",
+      "platform": "CyLab",
+      "title": "logon",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-041",
+      "platform": "CyLab",
+      "title": "Insp3ct0r",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
+    },
+    {
+      "id": "cl-042",
+      "platform": "CyLab",
+      "title": "where are the robots",
+      "category": "Web exploitation",
+      "status": "solved",
+      "writeup_status": "undocumented",
+      "completed_at": null,
+      "writeup_path": null,
+      "evidence": "user screenshot"
     }
   ],
   "last_documentation_update": "2026-12-08"
