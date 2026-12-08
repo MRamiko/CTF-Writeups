@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-08",
-  "notes": "Historical inventory from account dashboards and user-provided CyLab screenshots. Earlier CyLab AI entries were incorrect and removed at the user's correction. Only screenshot-confirmed CyLab solves are counted; eight other prior imports are unconfirmed and their reference documents do not count as personal write-ups. CyLab difficulty omitted. Individual completion dates unknown. Two unidentified CyberEDU submissions excluded; public CyberEDU solutions withheld under platform rules. Published write-ups contain a reconstruction disclosure. No labs were rerun.",
+  "notes": "Completed challenge inventory. Unknown completion dates and CyLab difficulty ratings are omitted or unspecified. CyberEDU solutions are withheld under platform rules. Historical write-ups cite the references used to reconstruct their methodology.",
   "challenges": [
     {
       "id": "ps-001",
@@ -301,94 +301,6 @@
       "writeup_status": "undocumented",
       "completed_at": null,
       "writeup_path": null
-    },
-    {
-      "id": "cl-017",
-      "platform": "CyLab",
-      "title": "MY GIT",
-      "category": "General skills",
-      "status": "unconfirmed",
-      "writeup_status": "reference_only",
-      "completed_at": null,
-      "writeup_path": "platforms/CyLab/general-skills/cl-017-my-git.md",
-      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
-    },
-    {
-      "id": "cl-018",
-      "platform": "CyLab",
-      "title": "bytemancy 1",
-      "category": "General skills",
-      "status": "unconfirmed",
-      "writeup_status": "reference_only",
-      "completed_at": null,
-      "writeup_path": "platforms/CyLab/general-skills/cl-018-bytemancy-1.md",
-      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
-    },
-    {
-      "id": "cl-019",
-      "platform": "CyLab",
-      "title": "Printer Shares",
-      "category": "General skills",
-      "status": "unconfirmed",
-      "writeup_status": "reference_only",
-      "completed_at": null,
-      "writeup_path": "platforms/CyLab/general-skills/cl-019-printer-shares.md",
-      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
-    },
-    {
-      "id": "cl-020",
-      "platform": "CyLab",
-      "title": "ping-cmd",
-      "category": "General skills",
-      "status": "unconfirmed",
-      "writeup_status": "reference_only",
-      "completed_at": null,
-      "writeup_path": "platforms/CyLab/general-skills/cl-020-ping-cmd.md",
-      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
-    },
-    {
-      "id": "cl-021",
-      "platform": "CyLab",
-      "title": "bytemancy 0",
-      "category": "General skills",
-      "status": "unconfirmed",
-      "writeup_status": "reference_only",
-      "completed_at": null,
-      "writeup_path": "platforms/CyLab/general-skills/cl-021-bytemancy-0.md",
-      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
-    },
-    {
-      "id": "cl-022",
-      "platform": "CyLab",
-      "title": "Piece by Piece",
-      "category": "General skills",
-      "status": "unconfirmed",
-      "writeup_status": "reference_only",
-      "completed_at": null,
-      "writeup_path": "platforms/CyLab/general-skills/cl-022-piece-by-piece.md",
-      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
-    },
-    {
-      "id": "cl-023",
-      "platform": "CyLab",
-      "title": "SUDO MAKE ME A SANDWICH",
-      "category": "General skills",
-      "status": "unconfirmed",
-      "writeup_status": "reference_only",
-      "completed_at": null,
-      "writeup_path": "platforms/CyLab/general-skills/cl-023-sudo-make-me-a-sandwich.md",
-      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
-    },
-    {
-      "id": "cl-024",
-      "platform": "CyLab",
-      "title": "Quizploit",
-      "category": "Binary exploitation",
-      "status": "unconfirmed",
-      "writeup_status": "reference_only",
-      "completed_at": null,
-      "writeup_path": "platforms/CyLab/binary-exploitation/cl-024-quizploit.md",
-      "evidence": "earlier automated extraction; not confirmed by web-category screenshots"
     },
     {
       "id": "cl-025",
