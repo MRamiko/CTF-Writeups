@@ -1,6 +1,6 @@
 # Challenge tracker
 
-42 recorded solves; 13 published write-ups for recorded solves. Eight additional CyLab entries are unconfirmed and excluded from both totals; their reference documents are not personal solve claims.
+42 recorded solves; 13 published write-ups.
 
 ## PortSwigger
 
@@ -59,17 +59,5 @@
 | cl-041 | Insp3ct0r | Web exploitation | — | Solved | Undocumented |
 | cl-042 | where are the robots | Web exploitation | — | Solved | Undocumented |
 
-### Unconfirmed prior imports
 
-| ID | Challenge | Category | Difficulty | Completion | Write-up |
-|---|---|---|---|---|---|
-| cl-017 | MY GIT | General skills | — | Unconfirmed | [Reference only](../platforms/CyLab/general-skills/cl-017-my-git.md) |
-| cl-018 | bytemancy 1 | General skills | — | Unconfirmed | [Reference only](../platforms/CyLab/general-skills/cl-018-bytemancy-1.md) |
-| cl-019 | Printer Shares | General skills | — | Unconfirmed | [Reference only](../platforms/CyLab/general-skills/cl-019-printer-shares.md) |
-| cl-020 | ping-cmd | General skills | — | Unconfirmed | [Reference only](../platforms/CyLab/general-skills/cl-020-ping-cmd.md) |
-| cl-021 | bytemancy 0 | General skills | — | Unconfirmed | [Reference only](../platforms/CyLab/general-skills/cl-021-bytemancy-0.md) |
-| cl-022 | Piece by Piece | General skills | — | Unconfirmed | [Reference only](../platforms/CyLab/general-skills/cl-022-piece-by-piece.md) |
-| cl-023 | SUDO MAKE ME A SANDWICH | General skills | — | Unconfirmed | [Reference only](../platforms/CyLab/general-skills/cl-023-sudo-make-me-a-sandwich.md) |
-| cl-024 | Quizploit | Binary exploitation | — | Unconfirmed | [Reference only](../platforms/CyLab/binary-exploitation/cl-024-quizploit.md) |
-
-The CyLab inventory was corrected using user-provided screenshots. AI challenges were removed; IntroToBurp and Cookies are not marked solved and are excluded. [CyberEDU rules](https://app.cyber-edu.co/rules?tenant=cyberedu) restrict solution publication.
+[CyberEDU rules](https://app.cyber-edu.co/rules?tenant=cyberedu) restrict solution publication.
