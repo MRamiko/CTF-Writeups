@@ -28,4 +28,4 @@ Prefer opaque IDs mapped to fixed files. Resolve and validate canonical paths ag
 
 ---
 
-*Documentation note: This challenge is recorded as previously completed in my account inventory. This write-up was reconstructed with AI-assisted research from the cited material, not from contemporaneous personal notes. The methodology describes the documented approach, not a verified record of my exact original steps; no new solve was performed for this write-up.*
+*Note: This lab was completed previously. The methodology was reconstructed from the referenced material; the original solving notes are unavailable.*
