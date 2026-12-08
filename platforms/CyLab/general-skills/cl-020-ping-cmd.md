@@ -1,6 +1,6 @@
 # ping-cmd
 
-> **Completion unconfirmed:** Reference documentation only. This entry was imported from an unreliable automated extraction and is not counted as a personal solve until confirmed.
+> **Reference material:** Personal completion has not been confirmed.
 
 **Platform:** CyLab  
 **Category:** General skills  
@@ -30,4 +30,4 @@ Avoid shell invocation; pass validated addresses as individual arguments to a fi
 
 ---
 
-*Documentation note: AI-assisted reconstruction based on the cited material. Personal completion and original methodology have not been confirmed; no new solve was performed for this write-up.*
+*Note: This explanation is based on the cited references. Personal completion and original methodology have not been confirmed.*
