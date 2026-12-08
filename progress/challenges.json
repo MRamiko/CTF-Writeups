@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-08",
-  "notes": "Historical inventory imported from account dashboards; CyLab difficulty omitted. Individual completion dates unknown. Two unidentified CyberEDU submissions excluded.",
+  "notes": "Historical inventory imported from account dashboards; CyLab difficulty omitted. Individual completion dates unknown. Two unidentified CyberEDU submissions excluded. Public CyberEDU solutions withheld under platform rules; CyLab entries without adequate challenge-specific sources remain undocumented. Published write-ups contain a disclosure of reconstruction at the end. No labs were rerun.",
   "challenges": [
     {
       "id": "ps-001",
@@ -10,9 +10,9 @@
       "difficulty": "Apprentice",
       "url": "https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/PortSwigger/sql-injection/ps-001-sql-injection-vulnerability-in-where-clause-allowing-retrieval-of-hidden-data.md"
     },
     {
       "id": "ps-002",
@@ -22,9 +22,9 @@
       "difficulty": "Apprentice",
       "url": "https://portswigger.net/web-security/sql-injection/lab-login-bypass",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/PortSwigger/sql-injection/ps-002-sql-injection-vulnerability-allowing-login-bypass.md"
     },
     {
       "id": "ps-003",
@@ -34,9 +34,9 @@
       "difficulty": "Apprentice",
       "url": "https://portswigger.net/web-security/cross-site-scripting/reflected/lab-html-context-nothing-encoded",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/PortSwigger/xss/ps-003-reflected-xss-into-html-context-with-nothing-encoded.md"
     },
     {
       "id": "ps-004",
@@ -46,9 +46,9 @@
       "difficulty": "Apprentice",
       "url": "https://portswigger.net/web-security/cross-site-scripting/stored/lab-html-context-nothing-encoded",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/PortSwigger/xss/ps-004-stored-xss-into-html-context-with-nothing-encoded.md"
     },
     {
       "id": "ps-005",
@@ -58,9 +58,9 @@
       "difficulty": "Apprentice",
       "url": "https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/PortSwigger/xss/ps-005-dom-xss-in-document-write-sink-using-source-location-search.md"
     },
     {
       "id": "ps-006",
@@ -70,9 +70,9 @@
       "difficulty": "Apprentice",
       "url": "https://portswigger.net/web-security/file-path-traversal/lab-simple",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/PortSwigger/path-traversal/ps-006-file-path-traversal-simple-case.md"
     },
     {
       "id": "ps-007",
@@ -82,9 +82,9 @@
       "difficulty": "Apprentice",
       "url": "https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/PortSwigger/authentication/ps-007-username-enumeration-via-different-responses.md"
     },
     {
       "id": "ps-008",
@@ -94,9 +94,9 @@
       "difficulty": "Apprentice",
       "url": "https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/PortSwigger/authentication/ps-008-2fa-simple-bypass.md"
     },
     {
       "id": "ps-009",
@@ -106,9 +106,9 @@
       "difficulty": "Apprentice",
       "url": "https://portswigger.net/web-security/nosql-injection/lab-nosql-injection-detection",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/PortSwigger/nosql-injection/ps-009-detecting-nosql-injection.md"
     },
     {
       "id": "ps-010",
@@ -118,9 +118,9 @@
       "difficulty": "Practitioner",
       "url": "https://portswigger.net/web-security/nosql-injection/lab-nosql-injection-bypass-authentication",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/PortSwigger/nosql-injection/ps-010-exploiting-nosql-operator-injection-to-bypass-authentication.md"
     },
     {
       "id": "ps-011",
@@ -130,9 +130,9 @@
       "difficulty": "Practitioner",
       "url": "https://portswigger.net/web-security/nosql-injection/lab-nosql-injection-extract-data",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/PortSwigger/nosql-injection/ps-011-exploiting-nosql-injection-to-extract-data.md"
     },
     {
       "id": "ps-012",
@@ -142,9 +142,9 @@
       "difficulty": "Practitioner",
       "url": "https://portswigger.net/web-security/nosql-injection/lab-nosql-injection-extract-unknown-fields",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/PortSwigger/nosql-injection/ps-012-exploiting-nosql-operator-injection-to-extract-unknown-fields.md"
     },
     {
       "id": "ce-001",
@@ -308,9 +308,9 @@
       "title": "Trust But Verify",
       "category": "Artificial intelligence",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/CyLab/artificial-intelligence/cl-001-trust-but-verify.md"
     },
     {
       "id": "cl-002",
@@ -318,9 +318,9 @@
       "title": "Perceptron Train XOR",
       "category": "Artificial intelligence",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/CyLab/artificial-intelligence/cl-002-perceptron-train-xor.md"
     },
     {
       "id": "cl-003",
@@ -458,9 +458,9 @@
       "title": "Assistant or Agent?",
       "category": "Artificial intelligence",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/CyLab/artificial-intelligence/cl-016-assistant-or-agent.md"
     },
     {
       "id": "cl-017",
@@ -468,9 +468,9 @@
       "title": "MY GIT",
       "category": "General skills",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/CyLab/general-skills/cl-017-my-git.md"
     },
     {
       "id": "cl-018",
@@ -478,9 +478,9 @@
       "title": "bytemancy 1",
       "category": "General skills",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/CyLab/general-skills/cl-018-bytemancy-1.md"
     },
     {
       "id": "cl-019",
@@ -488,9 +488,9 @@
       "title": "Printer Shares",
       "category": "General skills",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/CyLab/general-skills/cl-019-printer-shares.md"
     },
     {
       "id": "cl-020",
@@ -498,9 +498,9 @@
       "title": "ping-cmd",
       "category": "General skills",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/CyLab/general-skills/cl-020-ping-cmd.md"
     },
     {
       "id": "cl-021",
@@ -508,9 +508,9 @@
       "title": "bytemancy 0",
       "category": "General skills",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/CyLab/general-skills/cl-021-bytemancy-0.md"
     },
     {
       "id": "cl-022",
@@ -518,9 +518,9 @@
       "title": "Piece by Piece",
       "category": "General skills",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/CyLab/general-skills/cl-022-piece-by-piece.md"
     },
     {
       "id": "cl-023",
@@ -528,9 +528,9 @@
       "title": "SUDO MAKE ME A SANDWICH",
       "category": "General skills",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/CyLab/general-skills/cl-023-sudo-make-me-a-sandwich.md"
     },
     {
       "id": "cl-024",
@@ -538,9 +538,9 @@
       "title": "Quizploit",
       "category": "Binary exploitation",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/CyLab/binary-exploitation/cl-024-quizploit.md"
     },
     {
       "id": "cl-025",
@@ -549,9 +549,10 @@
       "category": "Web exploitation",
       "url": "https://learn.cylabacademy.org/library/275",
       "status": "solved",
-      "writeup_status": "undocumented",
+      "writeup_status": "published",
       "completed_at": null,
-      "writeup_path": null
+      "writeup_path": "platforms/CyLab/web-exploitation/cl-025-inspect-html.md"
     }
-  ]
+  ],
+  "last_documentation_update": "2026-12-08"
 }
